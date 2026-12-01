@@ -1,5 +1,6 @@
 {
   "name": "ia-btp-laure-olivie",
+  "displayName": "IA BTP — Laure Olivié",
   "version": "1.0.0",
   "description": "Outils IA pour les professionnels du BTP : explication simple des termes techniques de chantier et compte rendu de chantier à partir d'une dictée vocale. Par Laure Olivié, formatrice IA spécialisée BTP.",
   "author": {
@@ -9,5 +10,16 @@
   },
   "homepage": "https://www.laureolivie.fr/formations",
   "license": "CC-BY-NC-4.0",
-  "keywords": ["BTP", "chantier", "construction", "compte rendu", "artisans", "formation IA", "français"]
+  "keywords": [
+    "BTP",
+    "chantier",
+    "construction",
+    "compte rendu",
+    "artisans",
+    "formation IA",
+    "français"
+  ],
+  "repository": "https://github.com/Laure78/ia-btp-laure-olivie",
+  "documentationUrl": "https://github.com/Laure78/ia-btp-laure-olivie#readme",
+  "supportUrl": "https://www.laureolivie.fr"
 }
