@@ -1,0 +1,15 @@
+{
+  "name": "laure-olivie-ia-btp",
+  "owner": {
+    "name": "Laure Olivié",
+    "email": "contact@laureolivie.fr"
+  },
+  "plugins": [
+    {
+      "name": "ia-btp-laure-olivie",
+      "source": "./",
+      "description": "Explication simple des termes de chantier et compte rendu de chantier à partir d'une dictée vocale.",
+      "version": "1.0.0"
+    }
+  ]
+}
