@@ -1,6 +1,6 @@
 ---
 name: explication-technique-btp
-description: Explique en langage simple un terme technique du BTP (DTU, norme, produit, procédé, sigle, document de chantier) à quelqu'un qui découvre le métier — stagiaire, nouvel embauché, assistante travaux. Réponse courte : 5 lignes maximum, un exemple concret de chantier, renvoi à la source officielle dès qu'un point normatif est en jeu. Déclencher dès que l'utilisateur écrit « c'est quoi [terme] », « explique-moi [terme] », « ça veut dire quoi [sigle] », « à quoi sert le DTU… », « explique simplement », « pour un débutant », ou demande la définition d'un mot de chantier, d'un sigle (EEP, SBS, ITE, PSE, DOE, OPR) ou d'une norme.
+description: "Explique en langage simple un terme technique du BTP (DTU, norme, produit, procédé, sigle, document de chantier) à quelqu'un qui découvre le métier — stagiaire, nouvel embauché, assistante travaux. Réponse courte : 5 lignes maximum, un exemple concret de chantier, renvoi à la source officielle dès qu'un point normatif est en jeu. Déclencher dès que l'utilisateur écrit « c'est quoi [terme] », « explique-moi [terme] », « ça veut dire quoi [sigle] », « à quoi sert le DTU… », « explique simplement », « pour un débutant », ou demande la définition d'un mot de chantier, d'un sigle (EEP, SBS, ITE, PSE, DOE, OPR) ou d'une norme."
 ---
 
 # Explication technique BTP
